@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Wooil's Home Page">
+    <title>Wooil's Home Page</title>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="manifest" href="assets/site.webmanifest">
+
+    <style>
+        :root {
+            --bg-color: #f5f5f7;
+            --text-color: #1d1d1f;
+            --link-color: #0056b3;
+            --link-visited: #551a8b;
+            --link-hover: #003d82;
+            --link-active: #002752;
+            --accent: #800000;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #121212;
+                --text-color: #e0e0e0;
+                --link-color: #66b2ff;
+                --link-visited: #c58af9;
+                --link-hover: #99ccff;
+                --link-active: #f5f5f7;
+                --accent: #ec3d3d;
+            }
+        }
+
+        body {
+            margin: 0;
+            padding: 8px;
+            box-sizing: border-box;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: "Times New Roman", Times, serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            min-height: 100dvh;
+        }
+
+        header, footer {
+            text-align: center;
+        }
+
+        h1, h2 {
+            color: var(--accent);
+        }
+
+        h1 span{
+            display: inline-block;
+        }
+
+        h1 span::first-letter {
+            font-size: 1.5em;
+        }
+
+        header p {
+            margin-block: 0.83em;
+            font-size: 1em;
+            font-style: italic;
+        }
+
+        h2 {
+            font-size: 1.17em;
+            margin-block: 1em;
+        }
+
+        main {
+            flex: 1;
+            width: min(80%, 150ch);
+            margin-inline: auto;
+        }
+
+        hr {
+            width: min(80%, 150ch);
+        }
+
+        li {
+            margin-bottom: 0.5em;
+        }
+
+        footer {
+            margin-bottom: 2rem;
+        }
+
+        .envelope {
+            font-size: 1.5em;
+        }
+
+        .modified {
+            font-size: 0.8em;
+            font-style: italic;
+        }
+
+        a {
+            color: var(--link-color);
+        }
+
+        a:visited {
+            color: var(--link-visited);
+        }
+
+        a:hover,
+        a:focus {
+            color: var(--link-hover);
+        }
+
+        a:active {
+            color: var(--link-active);
+        }
+
+        address {
+            font-style: normal;
+            margin-block: 1em;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <hgroup>
+            <h1>
+                <span>Wooil's</span>
+                <span>Home</span>
+                <span>Page</span>
+            </h1>
+            <p>Welcome to My Home Page!</p>
+        </hgroup>
+    </header>
+
+    <hr aria-hidden="true">
+
+    <main>
+        <p>
+            I wasn't expecting visitors, but I'm glad you stopped by.
+        </p>
+
+        <p>
+            I'm afraid there's very little to see here.
+            But since you've come all this way, the least I can do
+            is point you in a more interesting direction.
+        </p>
+
+        <section>
+            <h2>Some places on the World Wide Web . . .</h2>
+
+            <ul>
+                <li><a href="https://plato.stanford.edu/entries/ethics-ai/" target="_blank">AI is difficult...</a></li>
+                <li><a href="https://www.timeanddate.com/time/zones/aoe" target="_blank">AoE Now</a></li>
+                <li><a href="https://www.gutenberg.org/ebooks/11231" target="_blank">Bartleby, the Scrivener</a></li>
+                <li><a href="https://status.claude.com/" target="_blank">Claude Status</a></li>
+                <li><a href="https://xkcd.com/2347/" target="_blank">Dependency</a></li>
+                <li><a href="https://youtu.be/LxgMdjyw8uw" target="_blank">Hopefully...</a></li>
+                <li><a href="https://youtube.com/shorts/ZEzKDjEQHzU" target="_blank">Human vs. Bread</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <hr aria-hidden="true">
+
+    <footer>
+        <address>
+            <a href="mailto:hello@wooil.kim">
+                <span class="envelope" aria-hidden="true">&#9993;</span>
+                Send me an e-mail!
+            </a>
+        </address>
+
+        <p class="modified">
+            Last modified <time datetime="2026-12-20">December 20, 2026</time>.
+        </p>
+    </footer>
+</body>
+
+</html>
